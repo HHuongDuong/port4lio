@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Avatar placeholder</title>
+  <desc id="desc">Initials for Do Anh Duong</desc>
+  <rect width="240" height="240" fill="#f5f8fa"/>
+  <circle cx="120" cy="96" r="44" fill="#d8dee6"/>
+  <path d="M44 213c9-46 39-72 76-72s67 26 76 72" fill="#d8dee6"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#2c8a84" stroke-width="10"/>
+  <text x="120" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#173f5f">DAD</text>
+</svg>
