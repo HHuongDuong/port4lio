@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Do Anh Duong — Product Owner with experience in business analysis, AI products, and full-stack development."
+      content="Do Anh Duong — Full-stack Developer with experience in business analysis, AI products, and product ownership."
     />
     <meta name="color-scheme" content="light" />
-    <title>Do Anh Duong — Product Owner CV</title>
+    <title>Do Anh Duong — Full-stack Developer CV</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -26,7 +26,7 @@
     <main class="resume" aria-label="Do Anh Duong CV">
       <header class="resume-header">
         <h1>Do Anh Duong</h1>
-        <p class="target-position">Target position: <strong>Product Owner</strong></p>
+        <p class="target-position">Target position: <strong>Full-stack Developer</strong></p>
         <ul class="contact-list" aria-label="Contact information">
           <li>Nam Tu Liem, Hanoi</li>
           <li><a href="mailto:doaduongnd03@gmail.com">doaduongnd03@gmail.com</a></li>
@@ -38,10 +38,11 @@
       <section class="section summary" aria-labelledby="summary-heading">
         <h2 id="summary-heading">Summary</h2>
         <p>
-          Computer Science graduate with experience as a Product Owner, Business Analyst, and full-stack
-          developer. Defined feature scope, user flows, requirements, backlog priorities, and delivery
-          plans for an AI platform, supported by a technical foundation in system analysis, REST APIs,
-          databases, testing, and debugging.
+          Computer Science graduate from the University of Engineering and Technology -
+          Vietnam National University, with 1 year of software/backend development
+          experience. Solid foundation in system analysis, object-oriented design,
+          database management, testing, and debugging; focused on building REST APIs,
+          databases, admin dashboards, and internal operation tools.
         </p>
       </section>
 
@@ -58,6 +59,21 @@
 
       <section class="section" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Experience</h2>
+        <article class="entry">
+          <div class="entry-row">
+            <h3>Kaggle Connector — AI Video Generation</h3>
+            <a class="project-link" href="https://github.com/tinh-hoa/tu-vi-video-generator">Source code<span class="visually-hidden"> for Kaggle Connector</span></a>
+          </div>
+          <p class="position">Full-stack Developer · Personal Project</p>
+          <ul class="details">
+            <li>Built a React/TypeScript studio and FastAPI/SQLite backend for managing image-to-video projects, per-scene prompts, durations, seeds, generation presets, and take selection, with JSON import/export for scene plans.</li>
+            <li>Implemented Kaggle orchestration that packages scene images, prompts, and runner code into private Datasets, submits background notebook jobs, or connects to an existing Jupyter session through its API and WebSocket protocol.</li>
+            <li>Integrated Wan 2.2 I2V A14B GGUF with PyTorch and Diffusers across two NVIDIA T4 GPUs, using CPU offload, cached model packs, LightX2V LoRA presets, and parallel attention/VAE processing.</li>
+            <li>Persisted run snapshots, notebook version references, and progress events in SQLite to resume monitoring after restarts, recover completed clips, and prevent duplicate submissions. Verified input and output files with SHA-256 hashes.</li>
+            <li>Added Real-ESRGAN upscaling to 1080×1920 while preserving original clips, plus take review and ZIP export of approved MP4s with an ordered timeline.json for editing in Remotion.</li>
+          </ul>
+        </article>
+
         <article class="entry">
           <div class="entry-row">
             <h3><a href="https://huyenhoctinhhoa.com/" lang="vi">Huyền Học Tinh Hoa</a></h3>
@@ -128,8 +144,8 @@
         </article>
       </section>
 
-      <section class="section" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Projects</h2>
+      <section class="section projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">School Projects</h2>
         <article class="entry">
           <div class="entry-row">
             <h3>Multi-Platform Restaurant/Dinner Management System</h3>
