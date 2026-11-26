@@ -24,162 +24,169 @@
     </nav>
 
     <main class="resume" aria-label="Do Anh Duong CV">
-      <header class="resume-header">
-        <h1>Do Anh Duong</h1>
-        <p class="target-position">Target position: <strong>Full-stack Developer</strong></p>
-        <ul class="contact-list" aria-label="Contact information">
-          <li>Nam Tu Liem, Hanoi</li>
-          <li><a href="mailto:doaduongnd03@gmail.com">doaduongnd03@gmail.com</a></li>
-          <li><a href="tel:0919077688">0919077688</a></li>
-          <li><a href="https://github.com/HHuongDuong">github.com/HHuongDuong</a></li>
-        </ul>
-      </header>
-
-      <section class="section summary" aria-labelledby="summary-heading">
-        <h2 id="summary-heading">Summary</h2>
-        <p>
-          Computer Science graduate from the University of Engineering and Technology -
-          Vietnam National University, with 1 year of software/backend development
-          experience. Solid foundation in system analysis, object-oriented design,
-          database management, testing, and debugging; focused on building REST APIs,
-          databases, admin dashboards, and internal operation tools.
-        </p>
-      </section>
-
-      <section class="section" aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
-        <article class="entry">
-          <h3>University of Engineering and Technology — Vietnam National University</h3>
-          <div class="entry-row">
-            <p class="position">Computer Science</p>
-            <p class="date"><time datetime="2021">2021</time> – <time datetime="2025">2025</time></p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section" aria-labelledby="experience-heading">
-        <h2 id="experience-heading">Experience</h2>
-        <article class="entry">
-          <div class="entry-row">
-            <h3>Kaggle Connector — AI Video Generation</h3>
-            <a class="project-link" href="https://github.com/tinh-hoa/tu-vi-video-generator">Source code<span class="visually-hidden"> for Kaggle Connector</span></a>
-          </div>
-          <p class="position">Full-stack Developer · Personal Project</p>
-          <ul class="details">
-            <li>Built a React/TypeScript studio and FastAPI/SQLite backend for managing image-to-video projects, per-scene prompts, durations, seeds, generation presets, and take selection, with JSON import/export for scene plans.</li>
-            <li>Implemented Kaggle orchestration that packages scene images, prompts, and runner code into private Datasets, submits background notebook jobs, or connects to an existing Jupyter session through its API and WebSocket protocol.</li>
-            <li>Integrated Wan 2.2 I2V A14B GGUF with PyTorch and Diffusers across two NVIDIA T4 GPUs, using CPU offload, cached model packs, LightX2V LoRA presets, and parallel attention/VAE processing.</li>
-            <li>Persisted run snapshots, notebook version references, and progress events in SQLite to resume monitoring after restarts, recover completed clips, and prevent duplicate submissions. Verified input and output files with SHA-256 hashes.</li>
-            <li>Added Real-ESRGAN upscaling to 1080×1920 while preserving original clips, plus take review and ZIP export of approved MP4s with an ordered timeline.json for editing in Remotion.</li>
+      <div class="resume-page">
+        <header class="resume-header">
+          <h1>Do Anh Duong</h1>
+          <p class="target-position">Target position: <strong>Full-stack Developer</strong></p>
+          <ul class="contact-list" aria-label="Contact information">
+            <li>Nam Tu Liem, Hanoi</li>
+            <li><a href="mailto:doaduongnd03@gmail.com">doaduongnd03@gmail.com</a></li>
+            <li><a href="tel:0919077688">0919077688</a></li>
+            <li><a href="https://github.com/HHuongDuong">github.com/HHuongDuong</a></li>
           </ul>
-        </article>
+        </header>
 
-        <article class="entry">
-          <div class="entry-row">
-            <h3><a href="https://huyenhoctinhhoa.com/" lang="vi">Huyền Học Tinh Hoa</a></h3>
-            <p class="date"><time datetime="2026-08">Aug 2026</time> – Present</p>
-          </div>
-          <p class="position">Product Owner / Business Analyst / Full-stack Developer / Knowledge Base Curator · Independent Project</p>
-          <ul class="details">
-            <li>
-              Owned product scope and backlog priorities for a Tử Vi platform that generates 12-house birth charts.
-              <span class="screen-only">Designed the user journey from entering birth details to viewing a free overview and unlocking readings for each house.</span>
-            </li>
-            <li>
-              Defined requirements for guest access, saved charts, launch pricing, and credit-based unlocks.
-              <span class="screen-only">Specified eligibility for free unlocks at launch and when an explicit confirmation deducts a credit in paid mode.</span>
-            </li>
-            <li>
-              Built the Next.js/TypeScript frontend and Go/PostgreSQL backend for charts and rule-based readings.
-              <span class="screen-only">Separated chart generation from background reading jobs so users could see their chart while its interpretation was being generated.</span>
-            </li>
-            <li>
-              Integrated SePay QR payments and built admin tools for user accounts, pricing, and business reporting.
-              <span class="screen-only">Added paid-order lookup, chart search, and audit logs to support day-to-day operations.</span>
-            </li>
-            <li>
-              Crawled Tử Vi books and transcripts, validated rules, and published versioned knowledge base bundles.
-              <span class="screen-only">Used OCR for scanned PDFs, normalized star and house identifiers, and checked rule conditions against source passages before packaging approved rules for the Go reading engine.</span>
-            </li>
-          </ul>
-        </article>
+        <section class="section summary" aria-labelledby="summary-heading">
+          <h2 id="summary-heading">Summary</h2>
+          <p>
+            Computer Science graduate from the University of Engineering and Technology -
+            Vietnam National University, with 1 year of software/backend development
+            experience. Solid foundation in system analysis, object-oriented design,
+            database management, testing, and debugging; focused on building REST APIs,
+            databases, admin dashboards, and internal operation tools.
+          </p>
+        </section>
 
-        <article class="entry">
-          <div class="entry-row">
-            <h3><a href="https://ignify.co/">Ignify</a> — <a href="https://minhvanai.com">Minh Van AI</a></h3>
-            <p class="date"><time datetime="2026-04">Apr 2026</time> – <time datetime="2026-08">Aug 2026</time></p>
-          </div>
-          <p class="position">Product Owner / Business Analyst / Full-stack Developer</p>
-          <ul class="details">
-            <li>Defined feature scope, user flows, requirements, backlog priorities, and delivery plans for an AI astrology platform covering Tu Vi charts, Tarot readings, personalized chat, reading history, and admin/content operations.</li>
-            <li>Developed authentication, reading APIs, a chat proxy, and a sysadmin CMS with Next.js and FastAPI; implemented PostgreSQL/Alembic models and Redis/Celery async jobs, with Gemini/Vertex AI in the platform stack.</li>
-            <li>Prepared Tu Vi/Tarot knowledge base bundles, validation artifacts, and runtime data.</li>
-          </ul>
-        </article>
+        <section class="section" aria-labelledby="education-heading">
+          <h2 id="education-heading">Education</h2>
+          <article class="entry">
+            <h3>University of Engineering and Technology — Vietnam National University</h3>
+            <div class="entry-row">
+              <p class="position">Computer Science</p>
+              <p class="date"><time datetime="2021">2021</time> – <time datetime="2025">2025</time></p>
+            </div>
+          </article>
+        </section>
 
-        <article class="entry">
-          <div class="entry-row">
-            <h3><a href="https://ignify.co/">Ignify</a> — Mira Mind</h3>
-            <p class="date"><time datetime="2026-02">Feb 2026</time> – <time datetime="2026-04">Apr 2026</time></p>
-          </div>
-          <p class="position">Full-stack Developer</p>
-          <ul class="details">
-            <li>Contributed to an AI-powered task and workflow management platform for spaces, tasks, processes, workflows, and admin operations.</li>
-            <li>Built REST APIs and service integrations with Java, Spring Boot, PostgreSQL/Flyway, Redis Streams, service-to-service authentication, and OpenAPI/event contracts.</li>
-            <li>Worked on FastAPI AI services, the Flowmind LLM gateway, streaming chat/task execution, and Next.js admin interfaces; used Docker, GHCR, and ArgoCD in the delivery workflow.</li>
-          </ul>
-        </article>
+        <section class="section" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Experience</h2>
+          <article class="entry">
+            <div class="entry-row">
+              <h3>Kaggle Connector — AI Video Generation</h3>
+            </div>
+            <p class="position">Full-stack Developer · Personal Project</p>
+            <ul class="details">
+              <li>Built a React/TypeScript studio and FastAPI/SQLite backend for managing image-to-video projects, per-scene prompts, durations, seeds, generation presets, and take selection, with JSON import/export for scene plans.</li>
+              <li>Implemented Kaggle orchestration that packages scene images, prompts, and runner code into private Datasets, submits background notebook jobs, or connects to an existing Jupyter session through its API and WebSocket protocol.</li>
+              <li>Integrated Wan 2.2 I2V A14B GGUF with PyTorch and Diffusers across two NVIDIA T4 GPUs, using CPU offload, cached model packs, LightX2V LoRA presets, and parallel attention/VAE processing.</li>
+              <li>Persisted run snapshots, notebook version references, and progress events in SQLite to resume monitoring after restarts, recover completed clips, and prevent duplicate submissions. Verified input and output files with SHA-256 hashes.</li>
+              <li>Added Real-ESRGAN upscaling to 1080×1920 while preserving original clips, plus take review and ZIP export of approved MP4s with an ordered timeline.json for editing in Remotion.</li>
+            </ul>
+          </article>
 
-        <article class="entry">
-          <div class="entry-row">
-            <h3><a href="https://ignify.co/">Ignify</a> — Online Werewolf Game</h3>
-            <p class="date"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-02">Feb 2026</time></p>
-          </div>
-          <p class="position">Team Lead / Full-stack Developer · Intern Project</p>
-          <ul class="details">
-            <li>Served as Team Lead and Scrum Master, coordinating tasks, sprint flow, and project delivery.</li>
-            <li>Built a real-time online game with a microservice architecture, WebSocket communication, and Kafka-based event messaging.</li>
-            <li>Developed Next.js frontend features and NestJS/Java backend services, including gameplay flow, API integration, and service communication.</li>
-          </ul>
-        </article>
-      </section>
+          <article class="entry">
+            <div class="entry-row">
+              <h3><a href="https://huyenhoctinhhoa.com/" lang="vi">Huyền Học Tinh Hoa</a></h3>
+              <a class="project-link" href="https://huyenhoctinhhoa.com/">huyenhoctinhhoa.com</a>
+            </div>
+            <p class="position">Product Owner / Business Analyst / Full-stack Developer / Knowledge Base Curator · Independent Project</p>
+            <ul class="details">
+              <li>
+                Owned product scope and backlog priorities for a Tử Vi platform that generates 12-house birth charts.
+                Designed the user journey from entering birth details to viewing a free overview and unlocking readings for each house.
+              </li>
+              <li>
+                Defined requirements for guest access, saved charts, launch pricing, and credit-based unlocks.
+                Specified eligibility for free unlocks at launch and when an explicit confirmation deducts a credit in paid mode.
+              </li>
+              <li>
+                Built the Next.js/TypeScript frontend and Go/PostgreSQL backend for charts and rule-based readings.
+                Separated chart generation from background reading jobs so users could see their chart while its interpretation was being generated.
+              </li>
+              <li>
+                Integrated SePay QR payments and built admin tools for user accounts, pricing, and business reporting.
+                Added paid-order lookup, chart search, and audit logs to support day-to-day operations.
+              </li>
+              <li>
+                Crawled Tử Vi books and transcripts, validated rules, and published versioned knowledge base bundles.
+                Used OCR for scanned PDFs, normalized star and house identifiers, and checked rule conditions against source passages before packaging approved rules for the Go reading engine.
+              </li>
+            </ul>
+          </article>
 
-      <section class="section projects" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">School Projects</h2>
-        <article class="entry">
-          <div class="entry-row">
-            <h3>Multi-Platform Restaurant/Dinner Management System</h3>
-            <a class="project-link" href="https://github.com/HHuongDuong/AutoManager">Source code<span class="visually-hidden"> for AutoManager</span></a>
-          </div>
-          <p class="position">Individual Project · Node.js, Express, PostgreSQL, React, Electron, React Native</p>
-          <ul class="details">
-            <li>Built a management application for web, desktop, and mobile, working across backend services, database design, and client-side features.</li>
-          </ul>
-        </article>
+        </section>
+      </div>
 
-        <article class="entry">
-          <div class="entry-row">
-            <h3>Web-Based Flight Reservation System</h3>
-            <a class="project-link" href="https://github.com/HHuongDuong/QAirline">Source code<span class="visually-hidden"> for QAirline</span></a>
-          </div>
-          <p class="position">Group &amp; Individual Projects</p>
-          <ul class="details">
-            <li>Developed the group reservation system with Python, PostgreSQL, and JavaScript; built the individual version with Java, MySQL, and JavaScript.</li>
-          </ul>
-        </article>
-      </section>
+      <div class="resume-page">
+        <section class="section" aria-labelledby="experience-continued-heading">
+          <h2 id="experience-continued-heading">Experience (continued)</h2>
+          <article class="entry">
+            <div class="entry-row">
+              <h3><a href="https://ignify.co/">Ignify</a> — <a href="https://minhvanai.com">Minh Van AI</a></h3>
+              <p class="date"><time datetime="2026-04">Apr 2026</time> – <time datetime="2026-08">Aug 2026</time></p>
+            </div>
+            <p class="position">Product Owner / Business Analyst / Full-stack Developer</p>
+            <ul class="details">
+              <li>Defined feature scope, user flows, requirements, backlog priorities, and delivery plans for an AI astrology platform covering Tu Vi charts, Tarot readings, personalized chat, reading history, and admin/content operations.</li>
+              <li>Developed authentication, reading APIs, a chat proxy, and a sysadmin CMS with Next.js and FastAPI; implemented PostgreSQL/Alembic models and Redis/Celery async jobs, with Gemini/Vertex AI in the platform stack.</li>
+              <li>Prepared Tu Vi/Tarot knowledge base bundles, validation artifacts, and runtime data.</li>
+            </ul>
+          </article>
 
-      <section class="section" aria-labelledby="skills-heading">
-        <h2 id="skills-heading">Skills &amp; Languages</h2>
-        <dl class="skill-list">
-          <div><dt>Product &amp; Analysis:</dt><dd>Feature scoping, user flows, requirements, backlog prioritization, delivery planning</dd></div>
-          <div><dt>Backend &amp; Data:</dt><dd>Node.js, Express, Python, Java, REST APIs, OOP, PostgreSQL, MySQL, schema design, basic query optimization</dd></div>
-          <div><dt>Frontend:</dt><dd>Next.js, React, JavaScript</dd></div>
-          <div><dt>Tools &amp; Delivery:</dt><dd>Git, Gitflow, code review, Docker, ArgoCD, GitOps; ChatGPT, Codex, Claude</dd></div>
-          <div><dt>Additional:</dt><dd>System analysis, testing, debugging, English technical documentation</dd></div>
-          <div><dt>Language:</dt><dd>English — IELTS 7.0</dd></div>
-        </dl>
-      </section>
+          <article class="entry">
+            <div class="entry-row">
+              <h3><a href="https://ignify.co/">Ignify</a> — Mira Mind</h3>
+              <p class="date"><time datetime="2026-02">Feb 2026</time> – <time datetime="2026-04">Apr 2026</time></p>
+            </div>
+            <p class="position">Full-stack Developer</p>
+            <ul class="details">
+              <li>Contributed to an AI-powered task and workflow management platform for spaces, tasks, processes, workflows, and admin operations.</li>
+              <li>Built REST APIs and service integrations with Java, Spring Boot, PostgreSQL/Flyway, Redis Streams, service-to-service authentication, and OpenAPI/event contracts.</li>
+              <li>Worked on FastAPI AI services, the Flowmind LLM gateway, streaming chat/task execution, and Next.js admin interfaces; used Docker, GHCR, and ArgoCD in the delivery workflow.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-row">
+              <h3><a href="https://ignify.co/">Ignify</a> — Online Werewolf Game</h3>
+              <p class="date"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-02">Feb 2026</time></p>
+            </div>
+            <p class="position">Team Lead / Full-stack Developer · Intern Project</p>
+            <ul class="details">
+              <li>Served as Team Lead and Scrum Master, coordinating tasks, sprint flow, and project delivery.</li>
+              <li>Built a real-time online game with a microservice architecture, WebSocket communication, and Kafka-based event messaging.</li>
+              <li>Developed Next.js frontend features and NestJS/Java backend services, including gameplay flow, API integration, and service communication.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="section" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">School Projects</h2>
+          <article class="entry">
+            <div class="entry-row">
+              <h3>Multi-Platform Restaurant/Dinner Management System</h3>
+              <a class="project-link" href="https://github.com/HHuongDuong/AutoManager">Source code<span class="visually-hidden"> for AutoManager</span></a>
+            </div>
+            <p class="position">Individual Project · Node.js, Express, PostgreSQL, React, Electron, React Native</p>
+            <ul class="details">
+              <li>Built a management application for web, desktop, and mobile, working across backend services, database design, and client-side features.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-row">
+              <h3>Web-Based Flight Reservation System</h3>
+              <a class="project-link" href="https://github.com/HHuongDuong/QAirline">Source code<span class="visually-hidden"> for QAirline</span></a>
+            </div>
+            <p class="position">Group &amp; Individual Projects</p>
+            <ul class="details">
+              <li>Developed the group reservation system with Python, PostgreSQL, and JavaScript; built the individual version with Java, MySQL, and JavaScript.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="section" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Skills &amp; Languages</h2>
+          <dl class="skill-list">
+            <div><dt>Product &amp; Analysis:</dt><dd>Feature scoping, user flows, requirements, backlog prioritization, delivery planning</dd></div>
+            <div><dt>Backend &amp; Data:</dt><dd>Node.js, Express, Python, Java, REST APIs, OOP, PostgreSQL, MySQL, schema design, basic query optimization</dd></div>
+            <div><dt>Frontend:</dt><dd>Next.js, React, JavaScript</dd></div>
+            <div><dt>Tools &amp; Delivery:</dt><dd>Git, Gitflow, code review, Docker, ArgoCD, GitOps; ChatGPT, Codex, Claude</dd></div>
+            <div><dt>Additional:</dt><dd>System analysis, testing, debugging, English technical documentation</dd></div>
+            <div><dt>Language:</dt><dd>English — IELTS 7.0</dd></div>
+          </dl>
+        </section>
+      </div>
     </main>
   </body>
 </html>

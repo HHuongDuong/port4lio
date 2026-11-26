@@ -22,7 +22,7 @@ body {
   color: var(--ink);
   font-family: var(--font-document);
   font-size: 11pt;
-  line-height: 1.25;
+  line-height: 1.35;
 }
 
 ::selection {
@@ -89,11 +89,22 @@ button:focus-visible {
 
 .resume {
   width: min(210mm, calc(100% - 40px));
-  min-height: 297mm;
   margin: 0 auto 40px;
+}
+
+.resume-page {
+  min-height: 297mm;
   padding: 15mm 16mm;
   background: var(--paper);
   box-shadow: 0 6px 28px rgb(0 0 0 / 7%);
+}
+
+.resume-page + .resume-page {
+  margin-top: 24px;
+}
+
+.resume-page > .section:first-child {
+  margin-top: 0;
 }
 
 h1,
@@ -151,7 +162,7 @@ h1 {
 }
 
 .section {
-  margin-top: 12px;
+  margin-top: 16px;
 }
 
 .section h2 {
@@ -167,7 +178,7 @@ h1 {
 }
 
 .entry + .entry {
-  margin-top: 8px;
+  margin-top: 12px;
 }
 
 .entry h3 {
@@ -267,8 +278,11 @@ h1 {
 
   .resume {
     width: 100%;
-    min-height: 0;
     margin: 0;
+  }
+
+  .resume-page {
+    min-height: 0;
     padding: 0 20px 32px;
     box-shadow: none;
   }
@@ -336,7 +350,7 @@ h1 {
 
 @page {
   size: A4;
-  margin: 8mm 12mm;
+  margin: 14mm 16mm;
 }
 
 @media print {
@@ -346,47 +360,32 @@ h1 {
   }
 
   body {
-    font-size: 10pt;
-    line-height: 1.18;
+    font-size: 11pt;
+    line-height: 1.35;
   }
 
-  .document-tools,
-  .screen-only {
+  .document-tools {
     display: none;
   }
 
   .resume {
     width: auto;
-    min-height: 0;
     margin: 0;
+  }
+
+  .resume-page {
+    min-height: 0;
     padding: 0;
     box-shadow: none;
   }
 
-  .section {
-    margin-top: 8px;
-  }
-
-  .section h2 {
-    margin-bottom: 4px;
-  }
-
-  .projects {
+  .resume-page + .resume-page {
     break-before: page;
     margin-top: 0;
   }
 
-  .entry + .entry {
-    margin-top: 7px;
-  }
-
   .entry {
     break-inside: avoid;
-  }
-
-  .details li + li,
-  .skill-list > div + div {
-    margin-top: 1px;
   }
 
   a {
